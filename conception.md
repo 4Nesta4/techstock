@@ -51,3 +51,10 @@ ventes
 | prix_unitaire | REAL | obligatoire (RG10) |
 
 Relation : 1 produit → 0 à N ventes.
+
+Décisions techniques (relecture du Tech Lead)
+PRAGMA foreign_keys = ON dans get_connexion() ; ON DELETE RESTRICT sur ventes.produit_id (RG7).
+Une vente = une transaction : seul enregistrer_vente() fait commit() / rollback() ; database.py ne fait jamais de commit.
+Réimport : vider_tables() avant l'import ; une IntegrityError est attrapée dans importer_produits() et envoyée dans les rejets.
+Seuil par défaut (5) défini une seule fois dans config.py.
+
