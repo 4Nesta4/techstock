@@ -1,10 +1,11 @@
-# Journal de bord IA – Équipe <nom>
+# Journal de bord IA – Équipe EscapePython
 
 > À remplir **au fil de l'eau**, après chaque interaction importante avec un agent. Ce journal alimente directement la partie 7 de votre rapport. 3 minutes par entrée suffisent.
 
 | Heure | Étape | Agent | Prompt envoyé (résumé) | Réponse retenue | Ce que nous avons modifié / rejeté et pourquoi |
 |---|---|---|---|---|---|
-| 09h20 | 1 | PO | « Quelles fonctionnalités sont indispensables ? » | Priorisation MoSCoW | Nous avons gardé l'export CSV en Should car… |
+| 10h20 | 1 | Assistant Claude (hors agents) | Exemples de User Stories et explication des 8 rejets du CSV | Modèle de backlog et exemples de phrases | Phrases choisies et adaptées par l'équipe |
+| 10h50 | 1 | PO (Camille) | Relecture du backlog, priorités | Ajout des critères d'acceptation US2, US3, US5, US6 ; alerte si quantité = seuil (RG6) ; quantité 0 refusée (RG4) ; fournisseur « Inconnu » (RG3) | Corrigé US2 (7 infos affichées), US6 (ajout valeur du stock), US3 (critère catégorie Réseau) à sa demande |
 | | | | | | |
 | | | | | | |
 | | | | | | |
